@@ -47,6 +47,10 @@ Every module section follows the same six parts:
 
 Each module that has them keeps its student guided notes and two lecture decks (click-to-reveal and no-animation) in a `<guide-name>-materials/` folder, linked from the module's card on `index.html`. Answer keys are not posted here.
 
+## NEC Code Hunts tab
+
+`nec-code-hunt.html` is a stand-alone code hunt worksheet (20 questions, 2017 NEC). Students look up each answer in the NEC through NFPA's free read-only access at nfpa.org/70. The code book itself is not posted here (it is copyrighted by NFPA), and the answer key is not posted here.
+
 ## Business tab
 
 `business.html` is the Business page. It holds the download link and steps for the Business Plan and Loan Assembly Guide (`Business_Plan_and_Loan_Assembly_Guide.docx`), a fillable Word file students complete and save as a PDF to turn in. Its content comes from SBA.gov guidance.

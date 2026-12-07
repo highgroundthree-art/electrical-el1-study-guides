@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEC Code Hunt #1 (2017 NEC) | Mr. Ellis CTE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{--bg:#EEF1F3;--surface:#fff;--ink:#14202B;--ink-soft:#46576A;--line:#C9D2DA;--band:#14202B;--band-ink:#F4F7F9;--accent:#C42B17;--caution:#F2B705;--caution-soft:#FFF3C4;--focus:#0B5FFF;
+--font-display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--font-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0F171E;--surface:#18232D;--ink:#EAF0F4;--ink-soft:#A5B4C2;--line:#2E3E4C;--band:#0A1016;--accent:#FF5A44;--caution-soft:#3A3210;--focus:#6AA2FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:920px;margin-inline:auto;padding-inline:16px}
+h1,h2,h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1.05;margin:0}
+.eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.band{background:var(--band);color:var(--band-ink);padding-block:34px 28px;border-bottom:8px solid var(--caution)}
+.band .eyebrow{color:var(--caution)}
+.band h1{font-size:clamp(2.5rem,9vw,4.2rem);font-weight:700;margin-top:10px}
+.band p{margin:14px 0 0;max-width:56ch;color:#D5DEE5;font-size:1.08rem}
+.tabs{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.tabs a{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--band-ink);border:2px solid var(--band-ink);padding:9px 16px;border-radius:3px}
+.tabs a:hover{background:var(--band-ink);color:var(--band)}
+.tabs a[aria-current="page"]{background:var(--caution);border-color:var(--caution);color:#14202B;font-weight:600}
+.box{margin-top:26px;background:var(--surface);border:1px solid var(--line);padding:18px 22px}
+.box h2{font-size:1.5rem;margin-bottom:8px}
+.box p{margin:0 0 8px;max-width:66ch}
+.notice{background:var(--caution-soft);border:2px solid var(--caution)}
+.steps{margin:0;padding-left:1.3em}.steps li{margin-bottom:8px;max-width:64ch}
+.dl{display:inline-block;margin-top:6px;font-weight:600;color:#fff;background:var(--accent);text-decoration:none;border:2px solid var(--accent);padding:12px 20px;border-radius:3px}
+.dl:hover{background:var(--ink);border-color:var(--ink)}
+.name{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.name label{font-weight:600;font-size:.95rem}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:3px;padding:8px 10px}
+textarea{min-height:58px;resize:vertical}
+h2.list{font-size:clamp(1.8rem,5vw,2.4rem);margin:40px 0 6px;border-top:8px solid var(--ink);padding-top:16px}
+.part{margin:0 0 14px;color:var(--ink-soft)}
+main{counter-reset:q}
+ol.hunt{list-style:none;margin:0;padding:0}
+ol.hunt>li{counter-increment:q;background:var(--surface);border:2px solid var(--ink);margin-bottom:14px;break-inside:avoid}
+ol.hunt>li .qhead{display:flex;gap:12px;align-items:center;background:var(--ink);color:var(--bg);padding:6px 14px;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+ol.hunt>li .qhead::before{content:"Q" counter(q);font-weight:600;color:var(--caution)}
+ol.hunt>li .qbody{padding:12px 16px}
+ol.hunt>li p.q{margin:0 0 10px;font-size:1.05rem}
+.ans{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:10px}
+.ans label{display:block;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.hint{font-size:.9rem;color:var(--ink-soft);margin:8px 0 0}
+.hint b{color:var(--ink)}
+footer{margin-top:48px;background:var(--band);color:#AEBBC7;padding-block:26px 30px;font-size:.92rem}
+footer strong{color:var(--band-ink)}footer p{margin:0 0 6px}
+.printbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button.pr{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);background:var(--surface);border:2px solid var(--ink);padding:10px 18px;border-radius:3px}
+button.pr:hover{background:var(--ink);color:var(--bg)}
+.printfoot{display:none}
+@media (max-width:560px){.ans{grid-template-columns:1fr}}
+@page{size:letter;margin:.6in .6in .7in;
+  @bottom-left{content:"Mr. Ellis CTE · NEC Code Hunt #1 · Bridge 1 — 2026-12-07";font-size:8pt;color:#555}
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font-size:8pt;color:#555}}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#000;--ink-soft:#333;--line:#999}
+  body{font-size:11pt;background:#fff}
+  .band{background:#fff;color:#000;border-bottom:4px solid #000;padding-block:0 10px}
+  .band .eyebrow{color:#000}.band p{color:#000}
+  .band h1{font-size:28pt}
+  .tabs,.printbar,.noprint,footer{display:none}
+  .box{border:1px solid #000;padding:10px 14px;margin-top:12px}
+  ol.hunt>li{border:1px solid #000;margin-bottom:8px}
+  ol.hunt>li .qhead{background:#fff;color:#000;border-bottom:1px solid #000}
+  ol.hunt>li .qhead::before{color:#000}
+  input[type=text],textarea{background:#fff;border:0;border-bottom:1px solid #000;border-radius:0;min-height:0}
+  textarea{height:44px}
+  .printfoot{display:block;font-size:8pt;color:#555;margin-top:14px}
+  .box{break-inside:avoid}.box h2{font-size:14pt}.steps li{margin-bottom:2px}
+  h2.list{font-size:16pt;margin:14px 0 4px;border-top:3px solid #000;padding-top:6px;break-after:avoid}
+  .part{margin:0 0 6px;break-after:avoid}
+  ol.hunt>li .qbody{padding:6px 10px}
+  ol.hunt>li p.q{margin:0 0 4px;font-size:11pt}
+  .ans label{font-size:8pt}
+  input[type=text]{height:22px;padding:2px}textarea{height:34px;padding:2px}
+}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <span class="eyebrow">Mr. Ellis CTE · NEC Code Hunt #1 · 2017 NEC</span>
+    <h1>NEC Code Hunt #1</h1>
+    <p>Twenty real-world questions. Your job: hunt down the rule in the National Electrical Code, write the section number where you found it, and write what the rule says, in your own words.</p>
+    <nav class="tabs" aria-label="Site sections">
+      <a href="index.html">Study Guides</a>
+      <a href="nec-code-hunt.html" aria-current="page">NEC Code Hunts</a>
+      <a href="business.html">Business</a>
+      <a href="financial-comprehension.html">Financial Comprehension</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="box notice" aria-labelledby="open">
+    <h2 id="open">Step 1: Open the code book (free)</h2>
+    <p>The NFPA, the group that writes the NEC, lets anyone read the code online for free. You can read it, but you can't download or print it.</p>
+    <ol class="steps">
+      <li>Go to <a href="https://www.nfpa.org/70" target="_blank" rel="noopener">nfpa.org/70</a> (NFPA 70 is the official name of the NEC).</li>
+      <li>Find the edition drop-down and pick <strong>2017</strong>. This hunt uses the 2017 edition.</li>
+      <li>Click <strong>Free Access</strong> (it may say "View Free Access").</li>
+      <li>Sign in, or make a free NFPA account with your email. Accept the terms.</li>
+      <li>Use the table of contents to jump to the article you need.</li>
+    </ol>
+    <a class="dl noprint" href="https://www.nfpa.org/70" target="_blank" rel="noopener">Open nfpa.org/70</a>
+  </section>
+
+  <section class="box" aria-labelledby="how">
+    <h2 id="how">Step 2: How to hunt</h2>
+    <ol class="steps">
+      <li><strong>Pick out the key words.</strong> "Bathroom," "receptacle," "countertop," "ground rod."</li>
+      <li><strong>Find the right article.</strong> Use the table of contents. Branch circuits are Article 210. Grounding is Article 250. Cables and raceways each have their own article in Chapter 3.</li>
+      <li><strong>Drill down.</strong> Article → section → subsection → numbered item. Example: <strong>210.52(C)(1)</strong> means Article 210, Section 52, subsection (C), item (1).</li>
+      <li><strong>Write the full section number</strong>, down to the letter and number in parentheses.</li>
+      <li><strong>Write the answer in your own words</strong>, with the number and unit (feet, inches, amps, AWG).</li>
+    </ol>
+    <p class="hint"><b>Heads up:</b> Article 100 is the definitions. Chapter 9 and the tables at the end of articles hold the numbers. Don't skip the exceptions. They can change the answer.</p>
+  </section>
+
+  <section class="box" aria-labelledby="who">
+    <h2 id="who">Your info</h2>
+    <div class="name">
+      <div><label for="n1">Name</label><input type="text" id="n1" autocomplete="off"></div>
+      <div><label for="n2">Class / period</label><input type="text" id="n2" autocomplete="off"></div>
+      <div><label for="n3">Date (YYYY-MM-DD)</label><input type="text" id="n3" autocomplete="off"></div>
+    </div>
+    <div class="printbar">
+      <button class="pr" type="button" onclick="window.print()">Print this worksheet</button>
+    </div>
+    <p class="hint noprint">Nothing you type here is saved or sent anywhere. Print it, or write your answers on paper, before you close the page.</p>
+  </section>
+
+  <h2 class="list">Part 1: Getting started</h2>
+  <p class="part">Chapter 1 and Article 200: what the code is for, who it's talking about, and wire colors.</p>
+  <ol class="hunt" start="1">
+    <li><div class="qhead">Article 90</div><div class="qbody">
+      <p class="q">What is the purpose of the NEC? Who or what is it trying to protect, and from what?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q1 code section"></div><div><label>Answer</label><textarea aria-label="Q1 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 100</div><div class="qbody">
+      <p class="q">The code keeps saying "qualified person." What two things does a person need to count as a qualified person?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q2 code section"></div><div><label>Answer</label><textarea aria-label="Q2 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 200</div><div class="qbody">
+      <p class="q">You're pulling a 12 AWG grounded (neutral) conductor. Which two insulation colors are allowed to identify it?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q3 code section"></div><div><label>Answer</label><textarea aria-label="Q3 answer"></textarea></div></div></div></li>
+  </ol>
+
+  <h2 class="list">Part 2: Room to work</h2>
+  <p class="part">Article 110: the clear space you need in front of a panel.</p>
+  <ol class="hunt" start="4">
+    <li><div class="qhead">Article 110</div><div class="qbody">
+      <p class="q">A 120/240-volt house panel is on a drywall wall. Nothing is on the other side of the working space. How deep must the clear working space in front of the panel be? (Hint: find the table, then figure out which "Condition" this is.)</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q4 code section"></div><div><label>Answer</label><textarea aria-label="Q4 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 110</div><div class="qbody">
+      <p class="q">The panel in Q4 is 14 inches wide. How wide must the working space in front of it be?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q5 code section"></div><div><label>Answer</label><textarea aria-label="Q5 answer"></textarea></div></div></div></li>
+  </ol>
+
+  <h2 class="list">Part 3: Branch circuits and receptacles in a house</h2>
+  <p class="part">Article 210: how many circuits, where receptacles go, and GFCI and AFCI protection.</p>
+  <ol class="hunt" start="6">
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">In a living room, what is the farthest any point along the wall (measured at the floor line) can be from a receptacle outlet?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q6 code section"></div><div><label>Answer</label><textarea aria-label="Q6 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">Along a kitchen wall countertop, what is the farthest any point can be from a receptacle outlet? How wide does a countertop space have to be before it needs a receptacle at all?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q7 code section"></div><div><label>Answer</label><textarea aria-label="Q7 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">In a bathroom, how close to the outside edge of each sink basin must the receptacle outlet be?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q8 code section"></div><div><label>Answer</label><textarea aria-label="Q8 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">A house hallway is 12 feet long. Does it need a receptacle? At what hallway length does the code start requiring one?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q9 code section"></div><div><label>Answer</label><textarea aria-label="Q9 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">For a one-family house, where must outdoor receptacles go, and how high above grade is the highest they can be mounted?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q10 code section"></div><div><label>Answer</label><textarea aria-label="Q10 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">How many small-appliance branch circuits does a house kitchen need at minimum, and what amp rating?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q11 code section"></div><div><label>Answer</label><textarea aria-label="Q11 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">What branch circuit must feed the bathroom receptacles (voltage and amps)? Can that circuit feed other outlets?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q12 code section"></div><div><label>Answer</label><textarea aria-label="Q12 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">Does a 120-volt, 20-amp receptacle in a house laundry area need GFCI protection? Name the exact list item that tells you.</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q13 code section"></div><div><label>Answer</label><textarea aria-label="Q13 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">Does a 15-amp, 120-volt branch circuit feeding outlets in a bedroom need arc-fault (AFCI) protection? Name three other rooms on the same list.</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q14 code section"></div><div><label>Answer</label><textarea aria-label="Q14 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 210</div><div class="qbody">
+      <p class="q">What lighting is required in every habitable room, kitchen, and bathroom of a house?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q15 code section"></div><div><label>Answer</label><textarea aria-label="Q15 answer"></textarea></div></div></div></li>
+  </ol>
+
+  <h2 class="list">Part 4: Wire size, protection, and grounding</h2>
+  <p class="part">Articles 240 and 250: breaker limits, ground wire size, and ground rods.</p>
+  <ol class="hunt" start="16">
+    <li><div class="qhead">Article 240</div><div class="qbody">
+      <p class="q">What is the largest overcurrent protection (breaker size) allowed for 12 AWG copper? (Hint: look for "small conductors.")</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q16 code section"></div><div><label>Answer</label><textarea aria-label="Q16 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 250</div><div class="qbody">
+      <p class="q">A circuit is protected by a 20-amp breaker. What is the minimum size copper equipment grounding conductor? (Hint: it's a table.)</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q17 code section"></div><div><label>Answer</label><textarea aria-label="Q17 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Article 250</div><div class="qbody">
+      <p class="q">You're driving ground rods for a service. How long must each rod be? If you drive two rods, how far apart must they be? (You'll need two sections for this one.)</p>
+      <div class="ans"><div><label>Code sections</label><input type="text" aria-label="Q18 code sections"></div><div><label>Answer</label><textarea aria-label="Q18 answer"></textarea></div></div></div></li>
+  </ol>
+
+  <h2 class="list">Part 5: Boxes and wiring methods</h2>
+  <p class="part">Articles 314, 334, and 358: box fill, NM cable, and EMT.</p>
+  <ol class="hunt" start="19">
+    <li><div class="qhead">Article 314</div><div class="qbody">
+      <p class="q">For box fill, how many cubic inches of box space does each 12 AWG conductor count for?</p>
+      <div class="ans"><div><label>Code section</label><input type="text" aria-label="Q19 code section"></div><div><label>Answer</label><textarea aria-label="Q19 answer"></textarea></div></div></div></li>
+    <li><div class="qhead">Articles 334 &amp; 358</div><div class="qbody">
+      <p class="q">Compare the support rules. NM cable (Romex) must be secured within ____ of a box and every ____. EMT must be secured within ____ of a box and every ____.</p>
+      <div class="ans"><div><label>Code sections</label><input type="text" aria-label="Q20 code sections"></div><div><label>Answer</label><textarea aria-label="Q20 answer"></textarea></div></div></div></li>
+  </ol>
+
+  <section class="box notice" aria-labelledby="ed">
+    <h2 id="ed">Edition check</h2>
+    <p>This hunt uses the <strong>2017 NEC</strong>. Your NCCER Electrical Level 1 book follows the 2020 NEC, and newer editions are out. Some section numbers and rules move or change between editions. Always use the edition the job, the inspector, or the test calls for.</p>
+  </section>
+
+  <p class="printfoot">Mr. Ellis CTE · NEC Code Hunt #1 (2017 NEC) · Bridge 1 — 2026-12-07 · Printed <span id="pd"></span></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Mr. Ellis CTE</strong> · Electrical CTE Instructor</p>
+    <p>This worksheet does not reproduce the code. Read the code itself through NFPA's free access at nfpa.org/70. NFPA 70 and National Electrical Code are registered trademarks of the National Fire Protection Association.</p>
+    <p>"Aim for perfection and take what you get." — Mr. Ellis</p>
+  </div>
+</footer>
+<script>
+(function(){
+  function d(){var t=new Date(),p=function(n){return String(n).padStart(2,"0")};return t.getFullYear()+"-"+p(t.getMonth()+1)+"-"+p(t.getDate());}
+  var s=document.getElementById("pd");
+  function set(){if(s)s.textContent=d();}
+  set();window.addEventListener("beforeprint",set);
+})();
+</script>
+</body>
+</html>

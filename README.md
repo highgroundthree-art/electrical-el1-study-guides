@@ -55,6 +55,10 @@ Each module that has them keeps its student guided notes and two lecture decks (
 
 `nec-code-hunt.html` is a stand-alone code hunt worksheet (20 questions, 2017 NEC). Students look up each answer in the NEC through NFPA's free read-only access at nfpa.org/70. The code book itself is not posted here (it is copyrighted by NFPA), and the answer key is not posted here.
 
+## Newsletters tab
+
+`newsletters.html` is the Loved Ones Newsletter archive: every issue as a PDF with its cover, newest first. The PDFs and cover images are in `newsletters/`. No student names, grades or roster numbers appear in any issue, and student faces are covered. To add an issue, put the PDF and a cover JPG in `newsletters/` and copy a card block on `newsletters.html` (the HTML comment there explains how).
+
 ## Business tab
 
 `business.html` is the Business page: **Start Your Own Business**, a self-guided class (about 20 hours, 13 units numbered 0–12) for program downtime. Students plan a business they dream of owning and fill in every blank as if opening it in Arizona: lean plan, market research, marketing, legal structure, the Arizona steps (ACC filing, trade name, EIN, ADOR TPT, city license, ROC or other trade board, employer rules), operations, startup costs, break-even, 12-month cash flow, 5-year projection, SBA funding and a loan package. Answers autosave in the student's browser (localStorage) with a JSON backup download/load. Unit 12 prints two documents: a business plan in SBA's nine-section format and a loan package (sources and uses, loan terms, practice personal financial statement, document checklist). Fees and rules were checked on 2026-12-07; recheck yearly. The older Word guide (`Business_Plan_and_Loan_Assembly_Guide.docx`) is still linked from Unit 0.

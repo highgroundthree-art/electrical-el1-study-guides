@@ -3,67 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Business Plan and Loan Assembly Guide | EVIT Electrical</title>
+<title>Start Your Own Business: Self-Guided Class | Mr. Ellis CTE</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-:root{--bg:#EEF1F3;--surface:#fff;--ink:#14202B;--ink-soft:#46576A;--line:#C9D2DA;--band:#14202B;--band-ink:#F4F7F9;--accent:#C42B17;--caution:#F2B705;--caution-soft:#FFF3C4;--focus:#0B5FFF;
+:root{--bg:#EEF1F3;--surface:#fff;--ink:#14202B;--ink-soft:#46576A;--line:#C9D2DA;--band:#14202B;--band-ink:#F4F7F9;--accent:#C42B17;--caution:#F2B705;--caution-soft:#FFF3C4;--focus:#0B5FFF;--good:#2E7D32;--good-soft:#E4F2E5;--bad:#B3261E;
 --font-display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--font-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root{--bg:#0F171E;--surface:#18232D;--ink:#EAF0F4;--ink-soft:#A5B4C2;--line:#2E3E4C;--band:#0A1016;--accent:#FF5A44;--caution-soft:#3A3210;--focus:#6AA2FF}}
+@media (prefers-color-scheme:dark){:root{--bg:#0F171E;--surface:#18232D;--ink:#EAF0F4;--ink-soft:#A5B4C2;--line:#2E3E4C;--band:#0A1016;--accent:#FF5A44;--caution-soft:#3A3210;--focus:#6AA2FF;--good:#6CC070;--good-soft:#1C3320;--bad:#FF8A80}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.wrap{max-width:920px;margin-inline:auto;padding-inline:16px}
+a{color:inherit}
+.wrap{max-width:980px;margin-inline:auto;padding-inline:16px}
 h1,h2,h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1.05;margin:0}
 .eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.band{background:var(--band);color:var(--band-ink);padding-block:34px 28px;border-bottom:8px solid var(--caution)}
+.band{background:var(--band);color:var(--band-ink);padding-block:30px 24px;border-bottom:8px solid var(--caution)}
 .band .eyebrow{color:var(--caution)}
-.band h1{font-size:clamp(2.5rem,9vw,4.2rem);font-weight:700;margin-top:10px}
-.band p{margin:14px 0 0;max-width:52ch;color:#D5DEE5;font-size:1.08rem}
-.notice{background:var(--caution-soft);border:2px solid var(--caution);padding:16px 20px;margin-top:26px}
-.notice h2{font-size:1.25rem}.notice p{margin:4px 0 0}
-.how{margin-top:26px;background:var(--surface);border:1px solid var(--line);padding:18px 22px}
-.how h2{font-size:1.4rem;margin-bottom:6px}.how p{margin:0 0 8px;max-width:64ch}
-h2.list{font-size:clamp(1.8rem,5vw,2.4rem);margin:40px 0 14px;border-top:8px solid var(--ink);padding-top:16px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));list-style:none;margin:0;padding:0}
-.mod{background:var(--surface);border:2px solid var(--ink);display:flex;flex-direction:column;min-height:190px}
-.mod .tag{background:var(--accent);color:#fff;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px}
-.mod.core .tag{background:#1B5FC9;color:#fff}
-.mod.el1 .tag{background:#F2B705;color:#14202B}
-.mod.el2 .tag{background:#E8710A;color:#14202B}
-.mod.soon .tag{background:var(--ink-soft);color:#fff}
-.key{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 16px;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.key span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid var(--ink)}
-.key .k-core::before{background:#1B5FC9}.key .k-el1::before{background:#F2B705}.key .k-el2::before{background:#E8710A}
-.mod .body{padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:8px}
-.mod h3{font-size:1.5rem;font-weight:700}
-.mod p{margin:0;font-size:.95rem;color:var(--ink-soft)}
-.mod a.go{margin-top:auto;font-weight:600;color:var(--ink);text-decoration:none;border:2px solid var(--ink);padding:8px 14px;border-radius:3px;text-align:center}
-.mod a.go:hover{background:var(--ink);color:var(--bg)}
-.mod .later{margin-top:auto;font-family:var(--font-mono);font-size:12px;color:var(--ink-soft)}
-footer{margin-top:48px;background:var(--band);color:#AEBBC7;padding-block:26px 30px;font-size:.92rem}
-footer strong{color:var(--band-ink)}footer p{margin:0 0 6px}
-
-.tabs{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.band h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:700;margin-top:10px}
+.band p{margin:12px 0 0;max-width:60ch;color:#D5DEE5;font-size:1.05rem}
+.tabs{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
 .tabs a{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--band-ink);border:2px solid var(--band-ink);padding:9px 16px;border-radius:3px}
 .tabs a:hover{background:var(--band-ink);color:var(--band)}
 .tabs a[aria-current="page"]{background:var(--caution);border-color:var(--caution);color:#14202B;font-weight:600}
-.steps{margin:0;padding-left:1.3em}.steps li{margin-bottom:8px;max-width:64ch}
-.dl{display:inline-block;margin-top:6px;font-weight:600;color:#fff;background:var(--accent);text-decoration:none;border:2px solid var(--accent);padding:12px 20px;border-radius:3px}
-.dl:hover{background:var(--ink);border-color:var(--ink)}
-.biz{background:var(--surface);border:2px solid var(--ink);margin-top:16px;display:flex;flex-direction:column}
-.biz .tag{background:#2E7D32;color:#fff;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px}
-.biz .body{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
-.biz h3{font-size:1.5rem;font-weight:700}.biz p{margin:0;font-size:.95rem;color:var(--ink-soft)}
-.biz a.go{align-self:flex-start;font-weight:600;color:var(--ink);text-decoration:none;border:2px solid var(--ink);padding:8px 14px;border-radius:3px}
-.biz a.go:hover{background:var(--ink);color:var(--bg)}
+/* course shell */
+.bar{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:2px solid var(--ink);padding:10px 0}
+.bar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar select{flex:1 1 260px;font:inherit;font-weight:600;padding:8px 10px;border:2px solid var(--ink);border-radius:3px;background:var(--surface);color:var(--ink)}
+.meter{flex:1 1 160px;display:flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:12px}
+.meter .track{flex:1;height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.meter .fill{height:100%;background:var(--good);width:0}
+.saved{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-soft)}
+.unit{background:var(--surface);border:2px solid var(--ink);margin-top:22px}
+.unit>.head{background:var(--ink);color:var(--bg);padding:14px 18px}
+.unit>.head .eyebrow{color:var(--caution)}
+.unit>.head h2{font-size:clamp(1.8rem,6vw,2.5rem);margin-top:4px}
+.unit>.head p{margin:6px 0 0;font-size:.95rem;opacity:.9}
+.unit .inner{padding:6px 18px 18px}
+.unit h3{font-size:1.35rem;margin:24px 0 8px;border-top:4px solid var(--ink);padding-top:10px}
+.unit p,.unit li{max-width:70ch}
+.goal{background:var(--good-soft);border-left:6px solid var(--good);padding:10px 14px;margin-top:14px}
+.notice{background:var(--caution-soft);border:2px solid var(--caution);padding:12px 16px;margin:14px 0}
+.notice strong{display:block}
+.src{font-size:.88rem;color:var(--ink-soft)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:8px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.scroll{overflow-x:auto}
+.fld{margin:14px 0}
+.fld label{display:block;font-weight:600}
+.fld .help{display:block;font-size:.88rem;color:var(--ink-soft);margin-top:2px}
+input[type=text],input[type=number],textarea,select.in{width:100%;font:inherit;padding:8px 10px;border:2px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);margin-top:4px}
+input:focus,textarea:focus{border-color:var(--focus)}
+textarea{min-height:92px;resize:vertical}
+td input[type=text],td input[type=number]{margin:0;padding:6px;min-width:90px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+.chk input{width:22px;height:22px;flex:none;margin-top:3px}
+.out{font-family:var(--font-mono);font-weight:500}
+.big{font-size:1.15rem}
+.warn{color:var(--bad);font-weight:600}
+.ok{color:var(--good);font-weight:600}
+.qc{background:var(--bg);border:1px solid var(--line);padding:12px 14px;margin:10px 0}
+.qc p{margin:0 0 6px;font-weight:600}
+.qc label{display:flex;gap:8px;align-items:flex-start;margin:4px 0;font-weight:400}
+.qc .fb{margin-top:6px;font-size:.95rem}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);background:var(--surface);border:2px solid var(--ink);padding:10px 18px;border-radius:3px;text-decoration:none;display:inline-block}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.main:hover{background:var(--ink);border-color:var(--ink)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.hide{display:none!important}
+.stat{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:10px 0}
+.stat div{border:2px solid var(--ink);padding:10px;background:var(--surface)}
+.stat small{display:block;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft)}
+footer{margin-top:48px;background:var(--band);color:#AEBBC7;padding-block:26px 30px;font-size:.92rem}
+footer strong{color:var(--band-ink)}footer p{margin:0 0 6px}
+#doc{display:none}
+/* print */
+@media print{
+  body{background:#fff;color:#000;font-size:11.5pt;line-height:1.45}
+  header.band,.bar,#course,footer{display:none!important}
+  #doc{display:block}
+  #doc a{color:#000;text-decoration:none}
+  .pdoc h1{font-size:24pt;text-transform:none;letter-spacing:0;margin-bottom:4pt}
+  .pdoc h2{font-size:15pt;margin:16pt 0 6pt;border-bottom:2pt solid #000;padding-bottom:3pt;break-after:avoid}
+  .pdoc h3{font-size:12pt;margin:10pt 0 4pt;break-after:avoid}
+  .pdoc p{margin:0 0 6pt}
+  .pdoc table{font-size:9.5pt;break-inside:auto}
+  .pdoc tr{break-inside:avoid}
+  .pdoc th{background:#eee}
+  .pdoc .cover{border:3pt solid #000;padding:18pt;margin-bottom:14pt}
+  .pdoc .tag{font-family:var(--font-mono);font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase}
+  .pdoc .gap{color:#B3261E;font-style:italic}
+  .pdoc .pb{break-before:page}
+  .pdoc .keep{break-inside:avoid}
+}
+@page{size:letter;margin:.75in .75in .8in;
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font-family:Barlow,Arial,sans-serif;font-size:9pt;color:#444}}
 </style>
+<style id="pagefoot"></style>
 </head>
 <body>
 <header class="band">
   <div class="wrap">
-    <span class="eyebrow">EVIT Electrical · Business</span>
-    <h1>Business Plan &amp;<br>Loan Assembly Guide</h1>
-    <p>Build a business plan and a loan package step by step, using guidance from the U.S. Small Business Administration (SBA.gov).</p>
+    <span class="eyebrow">Mr. Ellis CTE · Business · Self-Guided Class</span>
+    <h1>Start Your Own Business</h1>
+    <p>Dream up your own business. Learn each step. Fill in the blanks as if you were really opening it in Arizona. At the end, print a full business plan and a loan package ready for a lender to review.</p>
     <nav class="tabs" aria-label="Site sections">
       <a href="index.html">Study Guides</a>
       <a href="nec-reference.html">NEC Reference</a>
@@ -74,43 +118,496 @@ footer strong{color:var(--band-ink)}footer p{margin:0 0 6px}
   </div>
 </header>
 
-<main class="wrap">
-  <section class="how" aria-labelledby="s1">
-    <h2 id="s1">Step 1: Download your guide</h2>
-    <p>This is a Word file. Download it to your computer. You do not need a Google account.</p>
-    <a class="dl" href="Business_Plan_and_Loan_Assembly_Guide.docx" download>Download the fillable guide (Word file)</a>
-  </section>
+<div class="bar" id="bar">
+  <div class="wrap">
+    <label class="hide" for="jump">Go to unit</label>
+    <select id="jump" aria-label="Go to unit"></select>
+    <div class="meter" title="How much of the class you have filled in"><span id="pct">0%</span><div class="track"><div class="fill" id="fill"></div></div></div>
+    <span class="saved" id="saved" aria-live="polite">Not saved yet</span>
+  </div>
+</div>
 
-  <section class="how" aria-labelledby="s2">
-    <h2 id="s2">Step 2: Complete it</h2>
-    <ol class="steps">
-      <li>Open the file in Word.</li>
-      <li>Read each step. The content comes from SBA.gov, the U.S. government's small business website.</li>
-      <li>Type your answers in the empty boxes. The boxes grow as you type.</li>
-      <li>Type your name, class, team business name, and date at the top of page 1.</li>
-    </ol>
-  </section>
+<main class="wrap" id="course"></main>
 
-  <section class="how" aria-labelledby="s3">
-    <h2 id="s3">Step 3: Save as a PDF and turn it in</h2>
-    <ol class="steps">
-      <li>Click File, then Save As (or Print), and choose PDF.</li>
-      <li>Name the file with your last name and class period.</li>
-      <li>Submit the PDF for your grade. Your finished PDF is your assessment.</li>
-    </ol>
-  </section>
-
-  <section class="how" aria-labelledby="s4">
-    <h2 id="s4">Free expert help</h2>
-    <p>SCORE mentors give free business advice: <a href="https://www.sba.gov/score">sba.gov/score</a>. Lender Match finds SBA-approved lenders: <a href="https://www.sba.gov/loans/lender-match/">sba.gov/loans/lender-match</a>.</p>
-  </section>
-</main>
+<div id="doc"></div>
 
 <footer>
   <div class="wrap">
-    <p><strong>Mr. Ellis CTE</strong> · East Valley Institute of Technology (EVIT), Mesa, Arizona · Your Future, Your Way</p>
-    <p>Aim for perfection, take what you get.</p>
+    <p><strong>Mr. Ellis CTE</strong> · Start Your Own Business · Bridge 1 — 2026-12-07</p>
+    <p>Aim for perfection and take what you get. Get comfortable being uncomfortable. — Mr. Ellis</p>
+    <p>This class teaches the steps. It is not legal, tax or financial advice. Fees and rules change, so always check the official website before you pay or file anything.</p>
   </div>
 </footer>
+
+<script>
+"use strict";
+/* ---------- storage ---------- */
+const KEY="mrEllisBizClass_v1";
+let S={};
+function load(){try{const t=localStorage.getItem(KEY);if(t)S=JSON.parse(t)||{};}catch(e){S={};}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));stamp("Saved on this device "+new Date().toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}));}catch(e){stamp("Not saved. Download a backup!");}}
+function stamp(t){const el=document.getElementById("saved");if(el)el.textContent=t;}
+load();
+
+/* ---------- helpers ---------- */
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num=k=>{const v=parseFloat(String(S[k]??"").replace(/[$,\s]/g,""));return isFinite(v)?v:0;};
+const money=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString("en-US");
+const L=(href,text)=>`<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+
+function f(k,label,opt={}){
+  const t=opt.type||"text", help=opt.help?`<span class="help">${opt.help}</span>`:"";
+  const v=esc(S[k]??"");
+  let input;
+  if(t==="area") input=`<textarea id="${k}" data-k="${k}" placeholder="${esc(opt.ph||"")}">${v}</textarea>`;
+  else if(t==="num") input=`<input type="text" inputmode="decimal" id="${k}" data-k="${k}" value="${v}" placeholder="${esc(opt.ph||"0")}">`;
+  else if(t==="select") input=`<select class="in" id="${k}" data-k="${k}"><option value="">Choose one</option>${opt.options.map(o=>`<option${S[k]===o?" selected":""}>${esc(o)}</option>`).join("")}</select>`;
+  else input=`<input type="text" id="${k}" data-k="${k}" value="${v}" placeholder="${esc(opt.ph||"")}">`;
+  return `<div class="fld"><label for="${k}">${label}</label>${help}${input}</div>`;
+}
+function c(k,label){return `<label class="chk"><input type="checkbox" data-k="${k}"${S[k]?" checked":""}><span>${label}</span></label>`;}
+function nIn(k,ph){return `<input type="text" inputmode="decimal" data-k="${k}" id="${k}" value="${esc(S[k]??"")}" placeholder="${ph||"0"}" aria-label="${k}">`;}
+function tIn(k,ph){return `<input type="text" data-k="${k}" id="${k}" value="${esc(S[k]??"")}" placeholder="${ph||""}" aria-label="${k}">`;}
+function out(id,cls){return `<span class="out ${cls||""}" data-out="${id}">—</span>`;}
+
+/* ---------- money rows ---------- */
+const STARTUP=[["su_equip","Equipment and tools"],["su_vehicle","Vehicle (down payment or full price)"],["su_inv","First inventory and supplies"],["su_fees","Licenses, permits and filing fees (your Unit 6 total)"],["su_deposit","Rent and utility deposits"],["su_ins","Insurance (first payment)"],["su_tech","Computer, phone, software, website"],["su_launch","Signs and launch marketing"],["su_pro","Professional help (accountant, lawyer)"],["su_reno","Building changes or setup work"],["su_other1","Other"],["su_reserve","Working-capital reserve (cash to cover the first slow months)"]];
+const FIXED=[["fx_rent","Rent"],["fx_util","Utilities"],["fx_phone","Phone and internet"],["fx_ins","Insurance"],["fx_mkt","Marketing (from Unit 4)"],["fx_soft","Software and subscriptions"],["fx_vehicle","Vehicle, fuel and upkeep"],["fx_owner","Owner pay (what you pay yourself)"],["fx_wages","Employee wages and payroll costs"],["fx_other","Other monthly costs"]];
+const MONTHS=["M1","M2","M3","M4","M5","M6","M7","M8","M9","M10","M11","M12"];
+
+function calc(){
+  const r={};
+  r.startup=STARTUP.reduce((a,[k])=>a+num(k),0);
+  r.reserve=num("su_reserve");
+  r.owner=num("fd_owner"); r.other=num("fd_other");
+  r.loan=Math.max(0,r.startup-r.owner-r.other);
+  r.equityPct=r.startup>0?(r.owner+r.other)/r.startup*100:0;
+  r.ownerPct=r.startup>0?r.owner/r.startup*100:0;
+  const rate=num("ln_rate")/100/12, n=Math.round(num("ln_years")*12);
+  r.pay= r.loan>0&&n>0 ? (rate>0? r.loan*rate/(1-Math.pow(1+rate,-n)) : r.loan/n) : 0;
+  r.totalInterest = r.pay*n - r.loan;
+  r.fixedNoLoan=FIXED.reduce((a,[k])=>a+num(k),0);
+  r.fixed=r.fixedNoLoan+r.pay;
+  r.price=num("be_price"); r.vc=num("be_vc");
+  r.contrib=r.price-r.vc;
+  r.beUnits=r.contrib>0?r.fixed/r.contrib:0;
+  r.beRev=r.beUnits*r.price;
+  r.open=r.owner+r.other+r.loan-(r.startup-r.reserve);
+  let cash=r.open; r.months=[]; r.lowCash=Infinity; r.lowMonth="";
+  MONTHS.forEach((m,i)=>{const s=num("cf_"+i),rev=s*r.price,var_=s*r.vc,net=rev-var_-r.fixed;cash+=net;r.months.push({s,rev,var_,fixed:r.fixed,net,cash});if(cash<r.lowCash){r.lowCash=cash;r.lowMonth=m;}});
+  r.y1={rev:r.months.reduce((a,m)=>a+m.rev,0),var_:r.months.reduce((a,m)=>a+m.var_,0)};
+  r.y1.fixed=r.fixed*12; r.y1.net=r.y1.rev-r.y1.var_-r.y1.fixed;
+  const g=num("pj_growth")/100, cg=num("pj_costgrowth")/100, yrs=num("ln_years");
+  r.years=[];
+  for(let y=1;y<=5;y++){
+    const rev=r.y1.rev*Math.pow(1+g,y-1), var_=r.y1.var_*Math.pow(1+g,y-1);
+    const fixedNL=r.fixedNoLoan*12*Math.pow(1+cg,y-1), debt=(y<=yrs?r.pay*12:0);
+    r.years.push({y,rev,var_,fixed:fixedNL,debt,net:rev-var_-fixedNL-debt});
+  }
+  r.dscr=r.pay>0?(r.years[0].net+r.pay*12)/(r.pay*12):0;
+  r.feeTotal=["az_fee_acc","az_fee_tn","az_fee_tpt","az_fee_city","az_fee_trade","az_fee_other"].reduce((a,k)=>a+num(k),0);
+  r.pfsA=["pf_cash","pf_save","pf_vehicle","pf_tools","pf_otherA"].reduce((a,k)=>a+num(k),0);
+  r.pfsL=["pf_car","pf_cards","pf_student","pf_otherL"].reduce((a,k)=>a+num(k),0);
+  r.pfsNW=r.pfsA-r.pfsL;
+  return r;
+}
+function paint(){
+  const r=calc(), set=(id,html)=>document.querySelectorAll(`[data-out="${id}"]`).forEach(e=>e.innerHTML=html);
+  set("startup",money(r.startup)); set("reserve",money(r.reserve));
+  set("fixed",money(r.fixed)); set("fixedNoLoan",money(r.fixedNoLoan)); set("pay",money(r.pay));
+  set("contrib",money(r.contrib)); set("beUnits",r.beUnits?Math.ceil(r.beUnits).toLocaleString():"—");
+  set("beRev",r.beUnits?money(r.beRev):"—");
+  set("loan",money(r.loan)); set("owner",money(r.owner)); set("other",money(r.other));
+  set("equity", r.startup? `${r.ownerPct.toFixed(1)}% <span class="${r.ownerPct>=10?"ok":"warn"}">${r.ownerPct>=10?"Meets the 10% guideline":"Below 10%. Most SBA startup loans need at least 10% from you."}</span>`:"—");
+  set("interest",money(r.totalInterest>0?r.totalInterest:0));
+  set("open",money(r.open));
+  set("fees",money(r.feeTotal));
+  set("y1rev",money(r.y1.rev)); set("y1net",`<span class="${r.y1.net>=0?"ok":"warn"}">${money(r.y1.net)}</span>`);
+  set("lowcash",isFinite(r.lowCash)?`<span class="${r.lowCash>=0?"ok":"warn"}">${money(r.lowCash)} in ${r.lowMonth}${r.lowCash<0?" (you run out of cash. Fix this!)":""}</span>`:"—");
+  set("dscr",r.pay>0?`<span class="${r.dscr>=1.15?"ok":"warn"}">${r.dscr.toFixed(2)}</span>`:"—");
+  set("pfsA",money(r.pfsA)); set("pfsL",money(r.pfsL)); set("pfsNW",money(r.pfsNW));
+  r.months.forEach((m,i)=>{set("cfrev"+i,money(m.rev));set("cfnet"+i,`<span class="${m.net>=0?"":"warn"}">${money(m.net)}</span>`);set("cfcash"+i,`<span class="${m.cash>=0?"":"warn"}">${money(m.cash)}</span>`);});
+  r.years.forEach((y,i)=>{set("yrev"+i,money(y.rev));set("ycost"+i,money(y.var_+y.fixed));set("ydebt"+i,money(y.debt));set("ynet"+i,`<span class="${y.net>=0?"":"warn"}">${money(y.net)}</span>`);});
+}
+
+/* ---------- quick checks ---------- */
+function qc(u,list){
+  return `<h3>Quick check</h3>`+list.map((q,i)=>{const k=`qc_${u}_${i}`;return `<div class="qc" data-qc="${k}" data-a="${q[2]}"><p>${i+1}. ${q[0]}</p>${q[1].map((o,j)=>`<label><input type="radio" name="${k}" value="${j}"${String(S[k])===String(j)?" checked":""}> ${o}</label>`).join("")}<div class="fb" data-why="${esc(q[3])}"></div></div>`;}).join("");
+}
+function paintQC(){document.querySelectorAll(".qc").forEach(b=>{const k=b.dataset.qc,a=b.dataset.a,fb=b.querySelector(".fb");if(S[k]===undefined||S[k]===""){fb.innerHTML="";return;}const right=String(S[k])===a;fb.innerHTML=`<span class="${right?"ok":"warn"}">${right?"Correct.":"Not quite. Try again."}</span> ${right?fb.dataset.why:""}`;});}
+
+/* ---------- units ---------- */
+const U=[];
+U.push({t:"Start here",h:0.5,g:"Learn how this class works and how your work is saved.",body:()=>`
+<p>Welcome. In this class you will plan a business you would love to own someday. You will write about it as if you were opening it for real, here in Arizona.</p>
+<p>Each unit has three parts:</p>
+<ol><li><strong>Learn:</strong> a short lesson with links to real government websites.</li><li><strong>Do:</strong> fill in the blanks for your business.</li><li><strong>Check:</strong> a few quick questions to test yourself.</li></ol>
+<p>There are 12 units. Plan on about 20 hours total. Go at your own pace. Use the menu at the top to move around.</p>
+<p>At the end, you will print two finished documents:</p>
+<ol><li>A <strong>business plan</strong> in the nine-section format the U.S. Small Business Administration (SBA) recommends.</li><li>A <strong>loan package</strong> with the numbers and forms a lender reviews.</li></ol>
+<div class="notice"><strong>How saving works. Read this!</strong>Your answers save automatically in this browser on this device. They are not sent anywhere. If you clear your browser, switch phones or use a private tab, your work can be lost. Download a backup file often. You can load it on any device.</div>
+<div class="tools"><button class="btn" type="button" data-act="export">Download my backup file</button><label class="btn" for="imp">Load a backup file</label><input class="hide" type="file" id="imp" accept=".json,application/json"><button class="btn" type="button" data-act="clear">Erase everything and start over</button></div>
+<div class="notice"><strong>Stay safe</strong>This is a practice plan. Never type a real Social Security number, bank account number, card number or password anywhere in this class. Use made-up numbers for anything private.</div>
+${f("u0_name","Your name (as it should print on your plan)")}
+${f("u0_class","Class and period, or cohort")}
+${f("u0_date","Date you started",{ph:"YYYY-MM-DD"})}
+<p>Want the older Word version of this guide? <a href="Business_Plan_and_Loan_Assembly_Guide.docx" download>Download the Business Plan and Loan Assembly Guide (Word file)</a>.</p>
+<p>Free expert help is real and it is free: ${L("https://www.score.org","SCORE")} mentors and the ${L("https://www.sba.gov/local-assistance","SBA local assistance finder")} (Small Business Development Centers).</p>`});
+
+U.push({t:"Is owning a business right for me?",h:1.5,g:"Decide what kind of owner you want to be, and why.",body:()=>`
+<p>Owning a business means you are the boss. It also means every problem lands on your desk. Customers, bills, taxes and mistakes are all yours. Many owners work more hours than they did as employees, especially in the first year.</p>
+<p>So why do people do it? Freedom. The chance to build something. The chance to earn more than a paycheck. Pride in your name on the truck or the sign.</p>
+<h3>Owner vs. employee</h3>
+<div class="scroll"><table><tr><th></th><th>Employee</th><th>Owner</th></tr>
+<tr><td>Pay</td><td>Steady paycheck</td><td>Gets paid only after the bills are paid</td></tr>
+<tr><td>Hours</td><td>Set by the boss</td><td>Set by you, often longer</td></tr>
+<tr><td>Risk</td><td>Low. You can find a new job.</td><td>High. You can lose the money you put in.</td></tr>
+<tr><td>Taxes</td><td>Taken out of your check</td><td>You set money aside and pay them yourself</td></tr>
+<tr><td>Upside</td><td>Raises and promotions</td><td>No ceiling. You own what you build.</td></tr></table></div>
+<p>Get comfortable being uncomfortable. That is the owner's job description.</p>
+${f("u1_dream","In one or two sentences, describe the business you dream of owning.",{type:"area"})}
+${f("u1_why","Why do you want to own this business?",{type:"area"})}
+${f("u1_skills","What skills do you already have that will help?",{type:"area",help:"Think about trade skills, people skills, school, sports, jobs and hobbies."})}
+${f("u1_learn","What skills will you need to learn or hire someone for?",{type:"area"})}
+${f("u1_hours","How many hours a week are you willing to work on it?",{type:"num",ph:"40"})}
+${f("u1_support","Who in your life will support you? How?",{type:"area",help:"Loved ones, mentors, teachers, past bosses."})}
+${f("u1_risk","How much risk are you comfortable with?",{type:"select",options:["Low: start small and part time","Medium: start full time with a small loan","High: go big with a larger loan"]})}
+${qc(1,[["Who is responsible for paying a business's bills on time?",["The bank","The owner","The customers"],1,"The owner is responsible for every bill, even in a slow month."],["Which is usually TRUE for a new business owner?",["They get a steady paycheck from day one","They often work more hours than an employee","They do not pay taxes"],1,"Most new owners work long hours, especially in year one."],["An owner pays income taxes by...",["Having them taken out of each paycheck automatically","Setting money aside and paying the taxes themselves","Never paying them"],1,"Owners must plan ahead and set money aside for taxes."]])}`});
+
+U.push({t:"Your idea and lean plan",h:1.5,g:"Turn your dream into a one-page lean plan.",body:()=>`
+<p>Before you write a long plan, sketch a short one. SBA calls this a <strong>lean startup plan</strong>. It fits on one page and answers the big questions fast. ${L("https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan","SBA: Write your business plan")}</p>
+<p>A good business solves a problem for a group of customers who will pay for the fix.</p>
+${f("u2_name","Business name idea",{help:"You will check if the name is available in Unit 6."})}
+${f("u2_industry","What kind of business is it?",{type:"select",options:["Construction or trade contractor","Food or restaurant","Retail store","Online store","Personal service (barber, fitness, cleaning, etc.)","Auto or repair","Professional service (design, tech, consulting)","Other"]})}
+${f("u2_what","What will you sell? List your main products or services.",{type:"area"})}
+${f("u2_problem","What problem do you solve for customers?",{type:"area"})}
+${f("u2_who","Who is your customer? Be specific.",{type:"area",help:"Example: homeowners in Mesa with houses built before 1990."})}
+${f("u2_value","Why will customers pick you over others? (Your value proposition)",{type:"area"})}
+${f("u2_channels","How will customers find you and buy from you? (Channels)",{type:"area"})}
+${f("u2_revenue","How will you make money? (Revenue streams)",{type:"area",help:"Per job, per item, monthly plan, hourly?"})}
+${f("u2_costs","What will your biggest costs be?",{type:"area"})}
+${f("u2_partners","Key partners and suppliers",{type:"area"})}
+${f("u2_activities","Key activities: what will you do every day?",{type:"area"})}
+${f("u2_resources","Key resources: what tools, people or places do you need?",{type:"area"})}
+${f("u2_relations","How will you keep customers coming back?",{type:"area"})}
+${qc(2,[["A lean startup plan is...",["A 50-page report","A short, one-page plan that hits the key points","A loan form"],1,"It is quick to write and easy to change."],["A value proposition explains...",["Why customers should choose you","How much your building costs","Your tax ID number"],0,"It is the promise of value you make to customers."],["A strong business idea...",["Solves a problem that customers will pay to fix","Copies the store next door exactly","Has no customers yet and no plan to find them"],0,"Start with a real problem and real customers."]])}`});
+
+U.push({t:"Market research",h:2.5,g:"Prove there are enough customers, and size up your competition.",body:()=>`
+<p>Market research means gathering facts about your customers and competitors. It keeps you from guessing. Lenders want to see that you did your homework. ${L("https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis","SBA: Market research and competitive analysis")}</p>
+<h3>Where to find facts (free)</h3>
+<ul><li>${L("https://data.census.gov","data.census.gov")}: how many people and households live in your area, their ages and incomes.</li>
+<li>${L("https://www.bls.gov","bls.gov")}: wages and job trends by industry.</li>
+<li>Google Maps and review sites: who your competitors are and what customers say about them.</li>
+<li>Talking to real people: ask at least three possible customers what they want and what they would pay.</li></ul>
+<div class="notice"><strong>Only true facts</strong>Write down where each number came from. If you do not know a fact yet, write [ADD: what I still need] instead of making it up.</div>
+${f("u3_area","Where will you do business? (city, town or area)")}
+${f("u3_size","How big is your market? Use a real number and its source.",{type:"area",help:"Example: Mesa has about ___ households (data.census.gov, 2026-12-07)."})}
+${f("u3_profile","Describe your typical customer.",{type:"area",help:"Age, income, where they live, what they care about."})}
+${f("u3_trends","What trends help or hurt your business?",{type:"area"})}
+<h3>Competitors</h3>
+<div class="scroll"><table><tr><th>Competitor</th><th>What they sell</th><th>Their price</th><th>Strength</th><th>Weakness</th></tr>
+${[1,2,3].map(i=>`<tr><td>${tIn("cp_n"+i)}</td><td>${tIn("cp_s"+i)}</td><td>${tIn("cp_p"+i)}</td><td>${tIn("cp_st"+i)}</td><td>${tIn("cp_w"+i)}</td></tr>`).join("")}</table></div>
+${f("u3_edge","Your competitive advantage: what will you do better?",{type:"area"})}
+${f("u3_talk","What did 3 possible customers tell you?",{type:"area",help:"Who you asked (first names or 'neighbor'), what they said, what they would pay."})}
+${qc(3,[["Which free website gives population and household income data?",["data.census.gov","a competitor's website","a social media ad"],0,"The U.S. Census Bureau publishes free data by city and ZIP code."],["If you do not know a fact yet, you should...",["Make up a number that sounds right","Mark it [ADD: ...] and find it later","Leave the plan blank"],1,"Lenders check facts. Made-up numbers hurt your credibility."],["Why study competitors?",["To copy them exactly","To find what you can do better","Because the state requires it"],1,"Knowing their weak spots shows you where to win."]])}`});
+
+U.push({t:"Marketing and sales",h:1.5,g:"Plan how you will price, promote and sell.",body:()=>`
+<p>Marketing gets people interested. Sales turns them into paying customers. Your plan should cover the four Ps:</p>
+<ul><li><strong>Product:</strong> what you sell.</li><li><strong>Price:</strong> what you charge and why.</li><li><strong>Place:</strong> where and how customers buy.</li><li><strong>Promotion:</strong> how you get the word out.</li></ul>
+<p>Pricing tip: your price must cover the cost of making each sale, plus your share of rent, insurance and other fixed bills, plus profit. You will test your price with real math in Unit 8.</p>
+${f("u4_price","How will you set your prices?",{type:"area",help:"Cost plus a markup? Match competitors? Premium price for premium work?"})}
+${f("u4_list","Sample price list",{type:"area",help:"Example: Water heater swap $___; service call $___."})}
+<p><strong>Where will you promote?</strong> Check all that apply.</p>
+${["Google Business Profile","Website","Social media","Yard signs or truck wrap","Flyers and door hangers","Referrals and reviews","Trade shows and events","Partnerships with other businesses"].map((x,i)=>c("u4_ch"+i,x)).join("")}
+${f("u4_launch","Launch plan: what will you do in your first 30 days to get customers?",{type:"area"})}
+${f("u4_sales","Sales process: walk through how a stranger becomes a paying customer.",{type:"area"})}
+${f("u4_keep","How will you get repeat customers and referrals?",{type:"area"})}
+${f("fx_mkt","Monthly marketing budget ($)",{type:"num",help:"This number flows into your monthly costs in Unit 8."})}
+${qc(4,[["The four Ps are Product, Price, Place and...",["Payroll","Promotion","Profit"],1,"Promotion is how people hear about you."],["Your price must cover...",["Only the materials","Your costs, a share of fixed bills, and profit","Whatever the customer feels like paying"],1,"Underpricing is a common way new businesses fail."],["Which is a low-cost way to get customers?",["Referrals and reviews from happy customers","A billboard on the freeway","A TV ad"],0,"Happy customers are your cheapest marketing."]])}`});
+
+U.push({t:"Legal structure",h:1.5,g:"Choose how your business will be set up under the law.",body:()=>`
+<p>Your business structure affects your taxes, your paperwork and how much of your personal stuff is at risk if the business gets sued or cannot pay its debts. ${L("https://www.sba.gov/business-guide/launch-your-business/choose-business-structure","SBA: Choose a business structure")}</p>
+<div class="scroll"><table><tr><th>Structure</th><th>Who owns it</th><th>Protects personal assets?</th><th>Paperwork</th></tr>
+<tr><td>Sole proprietorship</td><td>One person</td><td>No. You and the business are the same.</td><td>Least. No filing with the Arizona Corporation Commission.</td></tr>
+<tr><td>General partnership</td><td>Two or more people</td><td>No</td><td>Low. Write a partnership agreement.</td></tr>
+<tr><td>LLC (limited liability company)</td><td>One or more members</td><td>Usually yes</td><td>Medium. File Articles of Organization with the Arizona Corporation Commission.</td></tr>
+<tr><td>Corporation</td><td>Shareholders</td><td>Usually yes</td><td>Most. Board, records, more tax filings.</td></tr></table></div>
+<p>Many small businesses in Arizona start as an LLC. Talk to an accountant or attorney before you decide for real. This class is not legal advice.</p>
+${f("u5_type","Which structure will you choose?",{type:"select",options:["Sole proprietorship","General partnership","LLC (single member)","LLC (multi-member)","Corporation"]})}
+${f("u5_why","Why is this structure right for you?",{type:"area"})}
+${f("u5_owners","Who are the owners, and what percent does each own?",{type:"area",help:"Example: Me 100%."})}
+${f("u5_agent","Who will be your statutory agent? (LLC and corporation only)",{help:"A person or company with an Arizona address who accepts legal papers for the business. You can serve as your own if you have an Arizona address."})}
+${qc(5,[["Which structure gives NO protection to your personal assets?",["LLC","Corporation","Sole proprietorship"],2,"A sole proprietor and the business are legally the same person."],["To form an LLC in Arizona, you file Articles of Organization with...",["The Arizona Corporation Commission","The IRS","Your city"],0,"The ACC handles LLC and corporation filings."],["A statutory agent...",["Accepts legal papers for the business","Sells your products","Is your bank"],0,"Arizona requires one for LLCs and corporations."]])}`});
+
+U.push({t:"Make it official in Arizona",h:2.5,g:"Walk through every step to legally open your business in Arizona.",body:()=>`
+<p>This is the real checklist. Work through each step for your business. Check the box when you have written down what you would do. Look up each fee on the official site and type it in.</p>
+<div class="notice"><strong>Fees change</strong>The fees below were checked on 2026-12-07. Always confirm on the official website before you pay.</div>
+<h3>Step 1. Pick and protect your name</h3>
+<p>Search your name on the ${L("https://ecorp.azcc.gov","Arizona Corporation Commission (ACC) eCorp")} site to see if an LLC or corporation already uses it. If you are a sole proprietor using a name other than your own, you can register a <strong>trade name</strong> with the ${L("https://azsos.gov","Arizona Secretary of State")}. It costs $10 and lasts 5 years. A trade name does not give you exclusive rights to the name.</p>
+${c("az_c1","I searched my business name on ACC eCorp.")}
+${f("az_namecheck","What did you find? Is your name available?",{type:"area"})}
+<h3>Step 2. Form your business with the ACC (LLC or corporation)</h3>
+<p>An LLC files <strong>Articles of Organization</strong> with the ACC. The filing fee is $50. Expedited (faster) service adds $35. You must name a statutory agent. ${L("https://azcc.gov/corporations","ACC Corporations Division")}</p>
+<p><strong>Publication rule:</strong> if your statutory agent's address is in Maricopa or Pima County, you do not have to publish. Otherwise, the LLC must publish a notice in an approved newspaper in the county 3 times within 60 days.</p>
+<p>Sole proprietors skip this step.</p>
+${c("az_c2","I know whether I file with the ACC, and how much it costs.")}
+<h3>Step 3. Get your federal EIN (free)</h3>
+<p>An Employer Identification Number (EIN) is your business's tax ID number. You get it ${L("https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number","free from the IRS online")} in minutes. Never pay a website to get one. You need it to open a business bank account and to hire employees.</p>
+${c("az_c3","I know how to get my EIN for free.")}
+<h3>Step 4. Arizona TPT license (sales tax)</h3>
+<p>Most businesses that sell goods, and many contractors, need a <strong>Transaction Privilege Tax (TPT) license</strong> from the ${L("https://azdor.gov/transaction-privilege-tax-tpt","Arizona Department of Revenue")}. Apply on ${L("https://www.aztaxes.gov","AZTaxes.gov")} with the Joint Tax Application. The same application also signs you up for employee withholding and state unemployment tax if you will have workers. The state fee is $12 per location, plus a fee for each city you do business in. You renew it every year.</p>
+${c("az_c4","I know whether I need a TPT license.")}
+<h3>Step 5. City business license</h3>
+<p>Each city has its own rules. Example: ${L("https://www.mesaaz.gov/Business-Development/Licensing/Mesa-General-Business-License","Mesa")} requires a general business license for most businesses with a physical presence in Mesa, including home-based businesses. To apply, you need a valid Arizona TPT license with your Mesa location added. Some cities, like Phoenix, do not issue a general business license but may require special licenses for certain businesses. Look up your city's website.</p>
+${f("az_city","Which city license(s) will you need? What did the city website say?",{type:"area"})}
+${c("az_c5","I checked my city's business license rules.")}
+<h3>Step 6. Third-party license for your trade</h3>
+<p>Some work needs a license from a state board before you can do it or advertise it.</p>
+<ul><li><strong>Contractors:</strong> the ${L("https://roc.az.gov","Arizona Registrar of Contractors (ROC)")} license is required when a job's labor and materials total $1,000 or more, or when the job needs a building permit. A handyman doing smaller jobs without permits may be exempt, but must put "not a licensed contractor" in every ad. ROC licenses usually require a qualifying party who passes exams, a bond and fees. Check roc.az.gov for your license class.</li>
+<li><strong>Food:</strong> food businesses need a health permit. In Maricopa County, the county issues it.</li>
+<li><strong>Other trades:</strong> barbers, cosmetologists, real estate agents and many others need a state license. Search "Arizona [your trade] license board."</li></ul>
+${f("az_trade","What third-party license do you need, if any? Which board issues it? What do you need to qualify?",{type:"area"})}
+${c("az_c6","I found out whether my trade needs a state license.")}
+<h3>Step 7. If you hire employees</h3>
+<ul><li>Arizona requires <strong>workers' compensation insurance</strong> for employers with one or more employees. ${L("https://www.azica.gov","Industrial Commission of Arizona")}</li>
+<li>Report each new hire to the state within 20 days.</li>
+<li>Register for state unemployment tax with ${L("https://des.az.gov","Arizona DES")}. You are liable once you pay $1,500 in wages in a quarter, or have a worker in 20 different weeks of a year.</li></ul>
+${c("az_c7","I know what I must do before I hire my first employee.")}
+<h3>Step 8. Insurance and a business bank account</h3>
+<p>Keep business money separate from personal money. Open a business checking account once you have your EIN and formation papers. Talk to an insurance agent about general liability insurance and, for vehicles, commercial auto insurance. Your lender and your customers may require proof of insurance.</p>
+${f("az_ins","What insurance will you need? Who will you ask for a quote?",{type:"area"})}
+${c("az_c8","I planned my bank account and insurance.")}
+<h3>Your licenses and fees</h3>
+<div class="scroll"><table><tr><th>Item</th><th>Cost ($)</th></tr>
+<tr><td>ACC filing (LLC or corporation; $0 for sole proprietor)</td><td>${nIn("az_fee_acc")}</td></tr>
+<tr><td>Trade name (if used)</td><td>${nIn("az_fee_tn")}</td></tr>
+<tr><td>Arizona TPT license (state + city fees)</td><td>${nIn("az_fee_tpt")}</td></tr>
+<tr><td>City business license</td><td>${nIn("az_fee_city")}</td></tr>
+<tr><td>Trade license (ROC or other board), including bond and exams</td><td>${nIn("az_fee_trade")}</td></tr>
+<tr><td>Other permits</td><td>${nIn("az_fee_other")}</td></tr>
+<tr><th>Total (copy this into Unit 8)</th><th>${out("fees","big")}</th></tr></table></div>
+${qc(6,[["Where do you get an EIN, and what does it cost?",["From the IRS, for free","From your city, for $50","From any website that charges a fee"],0,"The IRS issues EINs free online."],["An Arizona ROC license is required when a job's labor and materials total...",["$100 or more","$1,000 or more, or a permit is needed","$10,000 or more"],1,"Under $1,000 with no permit may qualify for the handyman exemption."],["Which agency issues the Arizona TPT license?",["Arizona Department of Revenue","Arizona Corporation Commission","The IRS"],0,"Apply through AZTaxes.gov."]])}`});
+
+U.push({t:"Location, operations and team",h:1.5,g:"Plan where you work, how the work gets done and who does it.",body:()=>`
+<p>Lenders want to know that you can actually deliver what you sell. This unit covers your <strong>operations</strong> (how the work gets done) and your <strong>management</strong> (who runs it).</p>
+${f("u7_loc","Where will the business operate?",{type:"select",options:["Home-based","Leased shop or office","Retail storefront","Mobile (truck, trailer, food truck)","Online only"]})}
+${f("u7_space","Describe your space and why it works.",{type:"area",help:"Size, zoning, parking, storage. Check your city's zoning for home-based businesses."})}
+${f("u7_equip","Equipment and tools you need",{type:"area"})}
+${f("u7_ops","A normal day: step by step, how does the work get done?",{type:"area"})}
+${f("u7_suppliers","Main suppliers and how you will pay them",{type:"area"})}
+${f("u7_hours","Business hours",{ph:"Mon-Fri 7am-4pm"})}
+<h3>Your team</h3>
+${f("u7_team","Who is on the team? List each role and what they do.",{type:"area",help:"Example: Owner: sales, estimating, field work. Part-time helper: installs."})}
+${f("u7_hire","Hiring plan: who will you hire, and when?",{type:"area"})}
+${f("u7_advisors","Your advisors",{type:"area",help:"SCORE mentor, accountant, banker, insurance agent, attorney."})}
+<h3>Owner resume</h3>
+<p>Lenders bet on the person. Show why you can run this business.</p>
+${f("u7_exp","Work experience (most recent first)",{type:"area"})}
+${f("u7_edu","Education, training and certifications",{type:"area",help:"Include OSHA cards, NCCER credentials and licenses you have or are working toward."})}
+${f("u7_wins","Achievements, awards and leadership",{type:"area"})}
+${qc(7,[["Operations describes...",["How the work gets done day to day","Your favorite color","Your tax rate"],0,"Lenders need to see you can deliver."],["Why do lenders care about the owner's resume?",["They want proof you can run the business","They are hiring you","It is required by the IRS"],0,"Experience lowers the lender's risk."],["Before running a business from home, you should check...",["Your city's zoning rules","The weather","Your phone plan"],0,"Some cities limit what can run from a home."]])}`});
+
+U.push({t:"Startup costs, pricing and break-even",h:2,g:"Total what it costs to open, and find how many sales you need to cover your bills.",body:()=>`
+<p>Now the numbers. The math is done for you. Your job is to make each number honest. Get real prices: look at supplier websites, call around, get quotes.</p>
+<h3>Startup costs (one-time, before you open)</h3>
+<div class="scroll"><table><tr><th>Item</th><th>Cost ($)</th></tr>
+${STARTUP.map(([k,l])=>`<tr><td>${l}</td><td>${nIn(k)}</td></tr>`).join("")}
+<tr><th>Total startup costs</th><th>${out("startup","big")}</th></tr></table></div>
+${f("su_notes","Where did these prices come from?",{type:"area",help:"Example: tools quoted at Home Depot website 2026-12-07; deposit from a lease listing."})}
+<h3>Monthly fixed costs (bills you pay even with zero sales)</h3>
+<div class="scroll"><table><tr><th>Item</th><th>Per month ($)</th></tr>
+${FIXED.map(([k,l])=>`<tr><td>${l}</td><td>${nIn(k)}</td></tr>`).join("")}
+<tr><td>Loan payment (calculated in Unit 11)</td><td>${out("pay")}</td></tr>
+<tr><th>Total monthly fixed costs</th><th>${out("fixed","big")}</th></tr></table></div>
+<h3>Price and break-even</h3>
+<p>Think of one average sale: one job, one meal, one haircut, one order.</p>
+${f("be_unit","What is one 'sale' for your business?",{ph:"One water heater install"})}
+${f("be_price","Average price of one sale ($)",{type:"num"})}
+${f("be_vc","Variable cost of one sale ($)",{type:"num",help:"Costs that go up with each sale: materials, parts, food, card fees, helper's hours on that job."})}
+<div class="stat"><div><small>Money left from each sale to pay bills</small>${out("contrib","big")}</div><div><small>Break-even sales per month</small>${out("beUnits","big")}</div><div><small>Break-even revenue per month</small>${out("beRev","big")}</div></div>
+<p class="src">Break-even sales = monthly fixed costs ÷ (price − variable cost). Below this number you lose money. Above it you make a profit.</p>
+${f("be_real","Is your break-even number realistic? How many sales a week is that? Explain.",{type:"area"})}
+${qc(8,[["Break-even is the point where...",["Sales cover all your costs, with zero profit","You become rich","You stop paying taxes"],0,"Every sale above break-even adds profit."],["Which is a FIXED cost?",["Rent","Materials for each job","Credit card fees on each sale"],0,"Rent stays the same no matter how many sales you make."],["If price is $100, variable cost is $40 and fixed costs are $3,000 a month, break-even is...",["30 sales","50 sales","75 sales"],1,"$3,000 ÷ ($100 − $40) = 50 sales."]])}`});
+
+U.push({t:"Financial projections",h:2,g:"Predict your first year month by month, then five years out.",body:()=>`
+<p>Projections are your best honest guess of the future. Lenders read them closely. Start slow: most new businesses take months to build up customers.</p>
+<div class="notice"><strong>Before you start</strong>Finish Unit 8 (prices and fixed costs) and Units 10 and 11 (funding and loan terms) first, or come back here after. The numbers on this page use them.</div>
+<h3>12-month cash flow</h3>
+<p>Type how many sales you expect each month. Everything else fills in.</p>
+<div class="stat"><div><small>Cash in the bank on opening day</small>${out("open","big")}</div><div><small>Lowest cash point</small>${out("lowcash","big")}</div></div>
+<div class="scroll"><table><tr><th>Month</th><th>Sales (#)</th><th>Revenue</th><th>Profit or loss</th><th>Cash at month end</th></tr>
+${MONTHS.map((m,i)=>`<tr><td>${m}</td><td>${nIn("cf_"+i)}</td><td>${out("cfrev"+i)}</td><td>${out("cfnet"+i)}</td><td>${out("cfcash"+i)}</td></tr>`).join("")}</table></div>
+<p class="src">Each month: revenue − variable costs − fixed costs (including the loan payment) = profit or loss. If cash goes below $0, you run out of money. Fix it with a bigger reserve, lower costs or a slower start.</p>
+<h3>Five-year projection</h3>
+${f("pj_growth","Expected sales growth per year after year 1 (%)",{type:"num",ph:"10"})}
+${f("pj_costgrowth","Expected growth in fixed costs per year (%)",{type:"num",ph:"3"})}
+<div class="scroll"><table><tr><th>Year</th><th>Revenue</th><th>Operating costs</th><th>Loan payments</th><th>Net profit</th></tr>
+${[0,1,2,3,4].map(i=>`<tr><td>Year ${i+1}</td><td>${out("yrev"+i)}</td><td>${out("ycost"+i)}</td><td>${out("ydebt"+i)}</td><td>${out("ynet"+i)}</td></tr>`).join("")}</table></div>
+<div class="stat"><div><small>Debt service coverage (year 1)</small>${out("dscr","big")}</div></div>
+<p class="src">Debt service coverage = cash available to pay the loan ÷ loan payments. Many SBA lenders look for 1.15 or higher. That means $1.15 of cash for every $1.00 of loan payment.</p>
+${f("pj_assume","List the assumptions behind your numbers.",{type:"area",help:"Example: 4 jobs in month 1 growing to 20 by month 12 because of referrals and Google reviews."})}
+${qc(9,[["A cash flow projection shows...",["When money comes in and goes out, month by month","Only your startup costs","Your personal credit score"],0,"It shows if you will ever run out of cash."],["A debt service coverage of 1.30 means...",["$1.30 of cash for every $1.00 of loan payments","You owe $1.30","You lost money"],0,"Higher is safer for the lender."],["Most new businesses should project...",["Full sales on day one","A slow start that builds over months","Zero costs"],1,"Honest, slow-start projections are more believable."]])}`});
+
+U.push({t:"Funding options and SBA programs",h:1.5,g:"Decide how you will pay for your startup costs.",body:()=>`
+<p>Every business is paid for by two kinds of money: <strong>equity</strong> (money you or investors put in) and <strong>debt</strong> (money you borrow and pay back with interest).</p>
+<h3>Where startup money comes from</h3>
+<ul><li>Your own savings (lenders want to see this)</li><li>Loved ones or investors (get it in writing)</li><li>Bank loans</li><li>SBA-backed loans from banks and other lenders</li><li>Equipment financing</li><li>Grants: rare for most for-profit startups</li></ul>
+<h3>SBA loan programs</h3>
+<p>The SBA does not usually lend the money itself. It guarantees part of the loan so lenders will say yes more often.</p>
+<div class="scroll"><table><tr><th>Program</th><th>Max amount</th><th>Best for</th></tr>
+<tr><td>${L("https://www.sba.gov/funding-programs/loans/7a-loans","7(a) loan")}</td><td>$5 million</td><td>Most needs: equipment, working capital, buying a business</td></tr>
+<tr><td>${L("https://www.sba.gov/funding-programs/loans/504-loans","504 loan")}</td><td>See SBA site</td><td>Real estate and big equipment</td></tr>
+<tr><td>${L("https://www.sba.gov/funding-programs/loans/microloans","Microloan")}</td><td>$50,000</td><td>Small startups. The average is about $13,000. Terms up to 7 years. Made through nonprofit lenders.</td></tr></table></div>
+<p><strong>Your skin in the game:</strong> under current SBA rules, startups getting a 7(a) loan generally need to put in at least <strong>10%</strong> of the total project cost themselves (called equity injection).</p>
+<p>Find a lender with ${L("https://www.sba.gov/funding-programs/loans/lender-match","SBA Lender Match")}.</p>
+${f("fd_owner","How much of your own money will you put in? ($)",{type:"num"})}
+${f("fd_other","Money from other sources, like loved ones or investors ($)",{type:"num",help:"Leave 0 if none."})}
+${f("fd_othersrc","Describe the other sources, if any.",{type:"area"})}
+<div class="stat"><div><small>Total startup costs</small>${out("startup","big")}</div><div><small>Loan you need</small>${out("loan","big")}</div><div><small>Your share</small>${out("equity")}</div></div>
+${f("fd_program","Which loan program fits you best, and why?",{type:"select",options:["SBA Microloan","SBA 7(a) loan","SBA 504 loan","Regular bank loan","No loan needed"]})}
+${f("fd_why","Explain your choice.",{type:"area"})}
+${f("fd_planb","Plan B: what will you do if the loan is denied?",{type:"area"})}
+${qc(10,[["Equity is...",["Money you or investors put in","Money you borrow","A type of tax"],0,"Debt is the borrowed part."],["The SBA microloan maximum is...",["$5,000","$50,000","$5 million"],1,"Microloans are for small startups."],["For most SBA 7(a) startup loans, the owner should put in at least...",["0%","10% of project costs","90% of project costs"],1,"Lenders want to see your own money at risk."]])}`});
+
+U.push({t:"Loan package",h:1.5,g:"Assemble the loan request and the papers a lender reviews.",body:()=>`
+<p>A loan package is your business plan plus the forms and numbers a lender needs to say yes. For SBA loans, lenders use forms such as <strong>SBA Form 1919</strong> (Borrower Information Form) and <strong>SBA Form 413</strong> (Personal Financial Statement). You will practice the key parts here. Real forms come from your lender or sba.gov.</p>
+<div class="notice"><strong>Practice only</strong>Use made-up numbers. Never type real account numbers, a Social Security number or a credit card number.</div>
+<h3>Sources and uses of funds</h3>
+<div class="scroll"><table><tr><th>Uses (what the money pays for)</th><th></th><th>Sources (where the money comes from)</th><th></th></tr>
+<tr><td>Startup costs (Unit 8)</td><td>${out("startup")}</td><td>Owner's money</td><td>${out("owner")}</td></tr>
+<tr><td>Includes working-capital reserve</td><td>${out("reserve")}</td><td>Other money</td><td>${out("other")}</td></tr>
+<tr><td></td><td></td><td>Loan requested</td><td>${out("loan","big")}</td></tr></table></div>
+<h3>Loan terms</h3>
+${f("ln_years","Loan length in years",{type:"num",ph:"7",help:"Microloans run up to 7 years. Equipment loans often run 7 to 10 years."})}
+${f("ln_rate","Interest rate (%)",{type:"num",ph:"11",help:"Ask a lender for current rates. SBA microloans typically run about 8% to 13%."})}
+<div class="stat"><div><small>Monthly payment</small>${out("pay","big")}</div><div><small>Total interest over the loan</small>${out("interest","big")}</div></div>
+${f("ln_use","Use of funds: explain exactly what the loan will buy.",{type:"area"})}
+${f("ln_collateral","Collateral: what could you pledge to back the loan?",{type:"area",help:"Equipment, vehicle, tools. Lenders may also ask for a personal guarantee."})}
+${f("ln_repay","How will you repay the loan? Point to your cash flow.",{type:"area"})}
+<h3>Practice personal financial statement</h3>
+<p>This mirrors the idea behind SBA Form 413: what you own minus what you owe equals your net worth. Use made-up numbers.</p>
+<div class="scroll"><table><tr><th>Assets (what you own)</th><th>$</th><th>Liabilities (what you owe)</th><th>$</th></tr>
+<tr><td>Cash</td><td>${nIn("pf_cash")}</td><td>Car loan</td><td>${nIn("pf_car")}</td></tr>
+<tr><td>Savings</td><td>${nIn("pf_save")}</td><td>Credit cards</td><td>${nIn("pf_cards")}</td></tr>
+<tr><td>Vehicle value</td><td>${nIn("pf_vehicle")}</td><td>Student loans</td><td>${nIn("pf_student")}</td></tr>
+<tr><td>Tools and equipment</td><td>${nIn("pf_tools")}</td><td>Other debts</td><td>${nIn("pf_otherL")}</td></tr>
+<tr><td>Other assets</td><td>${nIn("pf_otherA")}</td><td></td><td></td></tr>
+<tr><th>Total assets</th><th>${out("pfsA")}</th><th>Total liabilities</th><th>${out("pfsL")}</th></tr>
+<tr><th colspan="3">Net worth</th><th>${out("pfsNW","big")}</th></tr></table></div>
+<h3>Documents a lender will ask for</h3>
+${[["dk_plan","Business plan (you are building it)"],["dk_proj","Financial projections (Unit 9)"],["dk_pfs","Personal financial statement (SBA Form 413)"],["dk_1919","Borrower information form (SBA Form 1919)"],["dk_tax","Personal tax returns, usually the last 3 years"],["dk_resume","Owner resume (Unit 7)"],["dk_lic","Business licenses and formation papers (Unit 6)"],["dk_lease","Lease or quotes for equipment"],["dk_id","Photo ID (shown in person, never typed here)"]].map(([k,l])=>c(k,l)).join("")}
+${qc(11,[["Sources and uses must...",["Add up to the same total","Never match","List only your car"],0,"Every dollar used must come from somewhere."],["SBA Form 413 is a...",["Personal financial statement","Tax return","Business license"],0,"It lists what you own and owe."],["Net worth equals...",["Assets minus liabilities","Liabilities minus assets","Income minus rent"],0,"What you own minus what you owe."]])}`});
+
+U.push({t:"Executive summary, review and print",h:1,g:"Write your executive summary, fix the gaps, then print your plan and loan package.",body:()=>`
+<p>The executive summary comes first in the plan, but you write it last. It is the one page a busy lender reads first. Make it clear and confident.</p>
+${f("ex_mission","Mission statement: one sentence about why your business exists.",{type:"area"})}
+${f("ex_summary","Company summary: what you do, who you serve, where, and your structure.",{type:"area"})}
+${f("ex_why","Why will this business succeed?",{type:"area",help:"Use your market research, your experience and your break-even."})}
+${f("ex_ask","Your request: how much you are asking for, what it buys and how you will repay it.",{type:"area"})}
+${f("ex_goals","Goals for year 1 and year 5",{type:"area"})}
+<h3>Final check</h3>
+<div id="gaps"></div>
+<h3>Print your documents</h3>
+<p>Each button opens your print screen. To turn in a PDF, choose <strong>Save as PDF</strong> as the printer. Name the file with your last name and the document name.</p>
+<div class="tools"><button class="btn main" type="button" data-act="plan">Print business plan</button><button class="btn main" type="button" data-act="loan">Print loan package</button><button class="btn" type="button" data-act="export">Download my backup file</button></div>
+<p>Aim for perfection and take what you get. Then go show it to a SCORE mentor for real feedback.</p>`});
+
+/* ---------- render ---------- */
+let cur=0;
+function fieldsOf(i){const d=document.createElement("div");d.innerHTML=U[i].body();return [...d.querySelectorAll("[data-k]")].filter(e=>e.type!=="checkbox").map(e=>e.dataset.k);}
+const FIELDS=U.map((u,i)=>fieldsOf(i));
+function unitPct(i){const fs=FIELDS[i];if(!fs.length)return 100;return Math.round(fs.filter(k=>String(S[k]??"").trim()!=="").length/fs.length*100);}
+function progress(){
+  const all=FIELDS.flat(),done=all.filter(k=>String(S[k]??"").trim()!=="").length,p=all.length?Math.round(done/all.length*100):0;
+  document.getElementById("pct").textContent=p+"%";document.getElementById("fill").style.width=p+"%";
+  const j=document.getElementById("jump");[...j.options].forEach((o,i)=>o.textContent=`Unit ${i}: ${U[i].t} (${unitPct(i)}%)`);
+  const g=document.getElementById("gaps");
+  if(g){const open=U.map((u,i)=>[i,unitPct(i)]).filter(([,p])=>p<100);g.innerHTML=open.length?`<p class="warn">Still blank: ${open.map(([i,p])=>`<a href="#u${i}">Unit ${i}</a> (${p}%)`).join(", ")}. Blank answers print as red "not finished" notes.</p>`:`<p class="ok">Every unit is filled in. Nice work.</p>`;}
+}
+function render(i){
+  cur=Math.max(0,Math.min(U.length-1,i));const u=U[cur];
+  document.getElementById("course").innerHTML=`<section class="unit" aria-labelledby="ut"><div class="head"><span class="eyebrow">Unit ${cur} of ${U.length-1} · about ${u.h} ${u.h===1?"hour":"hours"}</span><h2 id="ut">${u.t}</h2></div><div class="inner"><div class="goal"><strong>Goal:</strong> ${u.g}</div>${u.body()}<div class="nav">${cur>0?`<button class="btn" type="button" data-go="${cur-1}">← Unit ${cur-1}</button>`:"<span></span>"}${cur<U.length-1?`<button class="btn main" type="button" data-go="${cur+1}">Unit ${cur+1}: ${U[cur+1].t} →</button>`:""}</div></div></section>`;
+  document.getElementById("jump").value=cur;
+  try{S._unit=cur;localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}
+  paint();paintQC();progress();
+}
+const jump=document.getElementById("jump");
+U.forEach((u,i)=>{const o=document.createElement("option");o.value=i;jump.appendChild(o);});
+jump.addEventListener("change",()=>{location.hash="u"+jump.value;});
+window.addEventListener("hashchange",()=>{const m=location.hash.match(/^#u(\d+)$/);if(m){render(+m[1]);window.scrollTo(0,document.getElementById("bar").offsetTop);}});
+
+document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;S[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;save();paint();progress();});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset&&t.dataset.k){S[t.dataset.k]=t.type==="checkbox"?t.checked:t.value;save();paint();progress();}
+  if(t.type==="radio"&&t.closest(".qc")){S[t.name]=t.value;save();paintQC();}
+  if(t.id==="imp"&&t.files[0]){const rd=new FileReader();rd.onload=()=>{try{const d=JSON.parse(rd.result);if(typeof d!=="object"||!d)throw 0;S=d;save();render(cur);alert("Backup loaded.");}catch(x){alert("That file could not be read. Pick the .json backup file from this class.");}};rd.readAsText(t.files[0]);}
+});
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-go],[data-act]");if(!b)return;
+  if(b.dataset.go!==undefined){location.hash="u"+b.dataset.go;return;}
+  const a=b.dataset.act;
+  if(a==="export"){const blob=new Blob([JSON.stringify(S,null,1)],{type:"application/json"});const url=URL.createObjectURL(blob);const x=document.createElement("a");const nm=(S.u0_name||"my").replace(/[^A-Za-z0-9]+/g,"-");x.href=url;x.download=`${nm}-business-class-backup-${today()}.json`;document.body.appendChild(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
+  if(a==="clear"){if(confirm("Erase all your answers on this device? Download a backup first if you want to keep them.")){S={};save();render(0);}}
+  if(a==="plan"||a==="loan")printDoc(a);
+});
+
+/* ---------- printed documents ---------- */
+function V(k,blank){const v=String(S[k]??"").trim();return v?esc(v).replace(/\n/g,"<br>"):`<span class="gap">[Not finished: ${blank||"fill this in"}]</span>`;}
+function P(k,blank){return `<p>${V(k,blank)}</p>`;}
+function H3P(t,k,blank){return `<h3>${t}</h3>${P(k,blank)}`;}
+function cover(title,r){
+  const biz=S.u2_name?esc(S.u2_name):'<span class="gap">[Business name]</span>';
+  return `<div class="cover keep"><div class="tag">Mr. Ellis CTE · Start Your Own Business · Class project</div><h1>${biz}</h1><p style="font-size:14pt;margin:0">${title}</p><p>Prepared by ${V("u0_name","your name")} · ${S.u3_area?esc(S.u3_area)+", Arizona":"Arizona"} · ${today()}</p><p class="tag">Practice document written for a class. Not submitted to or approved by the SBA.</p></div>`;
+}
+function cfTable(r){return `<table><tr><th>Month</th><th>Sales</th><th>Revenue</th><th>Variable costs</th><th>Fixed costs</th><th>Profit or loss</th><th>Ending cash</th></tr>${r.months.map((m,i)=>`<tr><td>${MONTHS[i]}</td><td>${m.s}</td><td>${money(m.rev)}</td><td>${money(m.var_)}</td><td>${money(m.fixed)}</td><td>${money(m.net)}</td><td>${money(m.cash)}</td></tr>`).join("")}<tr><th>Year 1</th><th>${r.months.reduce((a,m)=>a+m.s,0)}</th><th>${money(r.y1.rev)}</th><th>${money(r.y1.var_)}</th><th>${money(r.y1.fixed)}</th><th>${money(r.y1.net)}</th><th></th></tr></table><p>Cash on opening day: ${money(r.open)}. Lowest cash point: ${isFinite(r.lowCash)?money(r.lowCash)+" in "+r.lowMonth:"—"}.</p>`;}
+function yrTable(r){return `<table><tr><th>Year</th><th>Revenue</th><th>Operating costs</th><th>Loan payments</th><th>Net profit</th></tr>${r.years.map(y=>`<tr><td>Year ${y.y}</td><td>${money(y.rev)}</td><td>${money(y.var_+y.fixed)}</td><td>${money(y.debt)}</td><td>${money(y.net)}</td></tr>`).join("")}</table><p>Assumptions: sales grow ${num("pj_growth")}% per year after year 1; fixed costs grow ${num("pj_costgrowth")}% per year. Debt service coverage in year 1: ${r.pay>0?r.dscr.toFixed(2):"no loan"}.</p>`;}
+function startupTable(r){return `<table><tr><th>Startup item</th><th>Cost</th></tr>${STARTUP.filter(([k])=>num(k)).map(([k,l])=>`<tr><td>${l}</td><td>${money(num(k))}</td></tr>`).join("")}<tr><th>Total</th><th>${money(r.startup)}</th></tr></table>`;}
+function fixedTable(r){return `<table><tr><th>Monthly fixed cost</th><th>Amount</th></tr>${FIXED.filter(([k])=>num(k)).map(([k,l])=>`<tr><td>${l}</td><td>${money(num(k))}</td></tr>`).join("")}<tr><td>Loan payment</td><td>${money(r.pay)}</td></tr><tr><th>Total</th><th>${money(r.fixed)}</th></tr></table>`;}
+function sourcesUses(r){return `<table><tr><th>Uses of funds</th><th>Amount</th><th>Sources of funds</th><th>Amount</th></tr><tr><td>Startup costs (detail below)</td><td>${money(r.startup)}</td><td>Owner equity injection</td><td>${money(r.owner)}</td></tr><tr><td></td><td></td><td>Other equity or loans</td><td>${money(r.other)}</td></tr><tr><td></td><td></td><td>Loan requested</td><td>${money(r.loan)}</td></tr><tr><th>Total uses</th><th>${money(r.startup)}</th><th>Total sources</th><th>${money(r.owner+r.other+r.loan)}</th></tr></table><p>Owner's share of project cost: ${r.startup?r.ownerPct.toFixed(1)+"%":"—"}.</p>`;}
+function licenseList(){const rows=[["Business name search (ACC eCorp)","az_c1","az_namecheck"],["Formation with the Arizona Corporation Commission","az_c2",""],["Federal EIN (IRS, free)","az_c3",""],["Arizona TPT license (ADOR)","az_c4",""],["City business license","az_c5","az_city"],["Trade or state board license","az_c6","az_trade"],["Employer requirements","az_c7",""],["Bank account and insurance","az_c8","az_ins"]];
+  return `<table><tr><th>Step</th><th>Planned</th><th>Notes</th></tr>${rows.map(([l,ck,n])=>`<tr><td>${l}</td><td>${S[ck]?"Yes":"Not yet"}</td><td>${n&&S[n]?esc(S[n]).replace(/\n/g,"<br>"):""}</td></tr>`).join("")}<tr><th>Total license and fee costs</th><th colspan="2">${money(calc().feeTotal)}</th></tr></table>`;}
+function compTable(){return `<table><tr><th>Competitor</th><th>Sells</th><th>Price</th><th>Strength</th><th>Weakness</th></tr>${[1,2,3].map(i=>`<tr><td>${esc(S["cp_n"+i]||"")}</td><td>${esc(S["cp_s"+i]||"")}</td><td>${esc(S["cp_p"+i]||"")}</td><td>${esc(S["cp_st"+i]||"")}</td><td>${esc(S["cp_w"+i]||"")}</td></tr>`).join("")}</table>`;}
+function resume(){return `<h3>Owner: ${V("u0_name","name")}</h3><p><strong>Experience</strong><br>${V("u7_exp")}</p><p><strong>Education, training and certifications</strong><br>${V("u7_edu")}</p><p><strong>Achievements and leadership</strong><br>${V("u7_wins")}</p>`;}
+function promo(){const ch=["Google Business Profile","Website","Social media","Yard signs or truck wrap","Flyers and door hangers","Referrals and reviews","Trade shows and events","Partnerships with other businesses"].filter((x,i)=>S["u4_ch"+i]);return ch.length?ch.join(", "):'<span class="gap">[Not finished: pick promotion channels in Unit 4]</span>';}
+
+function planHTML(){const r=calc();return `<article class="pdoc">${cover("Business Plan",r)}
+<h2>1. Executive Summary</h2>${H3P("Mission","ex_mission")}${H3P("Company summary","ex_summary")}${H3P("Why we will succeed","ex_why")}${H3P("Funding request","ex_ask")}${H3P("Goals","ex_goals")}
+<h2 class="pb">2. Company Description</h2>${H3P("What we do","u2_what")}${H3P("The problem we solve","u2_problem")}${H3P("Who we serve","u2_who")}${H3P("What makes us different","u2_value")}<h3>Legal structure</h3><p>${V("u5_type","structure")}. ${V("u5_why")}</p><p>Owners: ${V("u5_owners")}</p><p>Statutory agent: ${V("u5_agent")}</p>
+<h2>3. Market Analysis</h2>${H3P("Market area","u3_area")}${H3P("Market size","u3_size")}${H3P("Target customer","u3_profile")}${H3P("Industry trends","u3_trends")}<h3>Competition</h3>${compTable()}${H3P("Competitive advantage","u3_edge")}${H3P("What customers told us","u3_talk")}
+<h2>4. Organization and Management</h2>${H3P("Team and roles","u7_team")}${H3P("Hiring plan","u7_hire")}${H3P("Advisors","u7_advisors")}<p>Owner resume: see Appendix.</p>
+<h2>5. Service or Product Line</h2>${H3P("Products and services","u2_what")}${H3P("Pricing","u4_list")}${H3P("Operations","u7_ops")}<p><strong>Location:</strong> ${V("u7_loc")}. ${V("u7_space")}</p><p><strong>Hours:</strong> ${V("u7_hours")}</p>${H3P("Equipment","u7_equip")}${H3P("Suppliers","u7_suppliers")}
+<h2>6. Marketing and Sales</h2>${H3P("Pricing strategy","u4_price")}<h3>Promotion</h3><p>${promo()}. Monthly marketing budget: ${money(num("fx_mkt"))}.</p>${H3P("Launch plan","u4_launch")}${H3P("Sales process","u4_sales")}${H3P("Customer retention","u4_keep")}
+<h2 class="pb">7. Funding Request</h2><p>We request a loan of <strong>${money(r.loan)}</strong> through ${V("fd_program","loan program")}, over ${num("ln_years")||"[?]"} years at an estimated ${num("ln_rate")||"[?]"}% interest. Estimated monthly payment: ${money(r.pay)}.</p>${sourcesUses(r)}${H3P("Use of funds","ln_use")}${H3P("Why this program","fd_why")}${H3P("Repayment","ln_repay")}${H3P("If the loan is denied","fd_planb")}
+<h2>8. Financial Projections</h2><h3>Startup costs</h3>${startupTable(r)}<h3>Monthly fixed costs</h3>${fixedTable(r)}<h3>Break-even</h3><p>One sale: ${V("be_unit")}. Average price ${money(r.price)}, variable cost ${money(r.vc)}. Break-even: ${r.beUnits?Math.ceil(r.beUnits)+" sales per month ("+money(r.beRev)+" in revenue)":"—"}.</p>${P("be_real")}<h3>12-month cash flow</h3>${cfTable(r)}<h3>Five-year projection</h3>${yrTable(r)}${H3P("Assumptions","pj_assume")}
+<h2 class="pb">9. Appendix</h2><h3>A. Owner resume</h3>${resume()}<h3>B. Arizona licensing checklist</h3>${licenseList()}<h3>C. Lean plan snapshot</h3><table><tr><th>Key partners</th><td>${V("u2_partners")}</td></tr><tr><th>Key activities</th><td>${V("u2_activities")}</td></tr><tr><th>Key resources</th><td>${V("u2_resources")}</td></tr><tr><th>Channels</th><td>${V("u2_channels")}</td></tr><tr><th>Revenue streams</th><td>${V("u2_revenue")}</td></tr><tr><th>Cost structure</th><td>${V("u2_costs")}</td></tr></table><h3>D. Sources of cost estimates</h3>${P("su_notes")}
+</article>`;}
+
+function loanHTML(){const r=calc();return `<article class="pdoc">${cover("Loan Package",r)}
+<h2>Loan Request Summary</h2><table><tr><th>Business</th><td>${V("u2_name")}</td></tr><tr><th>Owner</th><td>${V("u0_name")}</td></tr><tr><th>Legal structure</th><td>${V("u5_type")}</td></tr><tr><th>Location</th><td>${V("u3_area")}</td></tr><tr><th>Loan program</th><td>${V("fd_program")}</td></tr><tr><th>Amount requested</th><td>${money(r.loan)}</td></tr><tr><th>Term and rate</th><td>${num("ln_years")||"[?]"} years at ${num("ln_rate")||"[?]"}%</td></tr><tr><th>Monthly payment</th><td>${money(r.pay)}</td></tr><tr><th>Owner equity</th><td>${money(r.owner)} (${r.startup?r.ownerPct.toFixed(1):"—"}% of project cost)</td></tr><tr><th>Debt service coverage, year 1</th><td>${r.pay>0?r.dscr.toFixed(2):"—"}</td></tr></table>
+${H3P("Business in brief","ex_summary")}${H3P("Use of funds","ln_use")}
+<h2>Sources and Uses of Funds</h2>${sourcesUses(r)}${startupTable(r)}
+<h2>Collateral and Repayment</h2>${H3P("Collateral offered","ln_collateral")}${H3P("Repayment plan","ln_repay")}
+<h2 class="pb">Financial Statements</h2><h3>12-month cash flow</h3>${cfTable(r)}<h3>Five-year projection</h3>${yrTable(r)}<h3>Monthly fixed costs</h3>${fixedTable(r)}
+<h2 class="pb">Personal Financial Statement (practice)</h2><p class="tag">Practice version modeled on the idea of SBA Form 413. Made-up numbers. Not an official SBA form.</p><table><tr><th>Assets</th><th>$</th><th>Liabilities</th><th>$</th></tr><tr><td>Cash</td><td>${money(num("pf_cash"))}</td><td>Car loan</td><td>${money(num("pf_car"))}</td></tr><tr><td>Savings</td><td>${money(num("pf_save"))}</td><td>Credit cards</td><td>${money(num("pf_cards"))}</td></tr><tr><td>Vehicle</td><td>${money(num("pf_vehicle"))}</td><td>Student loans</td><td>${money(num("pf_student"))}</td></tr><tr><td>Tools and equipment</td><td>${money(num("pf_tools"))}</td><td>Other debts</td><td>${money(num("pf_otherL"))}</td></tr><tr><td>Other</td><td>${money(num("pf_otherA"))}</td><td></td><td></td></tr><tr><th>Total assets</th><th>${money(r.pfsA)}</th><th>Total liabilities</th><th>${money(r.pfsL)}</th></tr><tr><th colspan="3">Net worth</th><th>${money(r.pfsNW)}</th></tr></table>
+<h2>Owner Resume</h2>${resume()}
+<h2>Licenses and Registrations</h2>${licenseList()}
+<h2>Document Checklist</h2><table><tr><th>Document</th><th>Ready</th></tr>${[["dk_plan","Business plan"],["dk_proj","Financial projections"],["dk_pfs","Personal financial statement (SBA Form 413)"],["dk_1919","Borrower information form (SBA Form 1919)"],["dk_tax","Personal tax returns (last 3 years)"],["dk_resume","Owner resume"],["dk_lic","Licenses and formation papers"],["dk_lease","Lease or equipment quotes"],["dk_id","Photo ID (shown in person)"]].map(([k,l])=>`<tr><td>${l}</td><td>${S[k]?"Yes":"Not yet"}</td></tr>`).join("")}</table>
+</article>`;}
+
+function printDoc(which){
+  const name=S.u2_name?S.u2_name.replace(/"/g,"'"):"My Business";
+  document.getElementById("doc").innerHTML=which==="plan"?planHTML():loanHTML();
+  document.getElementById("pagefoot").textContent=`@page{@bottom-left{content:"Mr. Ellis CTE · ${which==="plan"?"Business Plan":"Loan Package"} · ${name.replace(/[\\"]/g,"")} · Bridge 1 — 2026-12-07 · Printed ${today()}";font-family:Barlow,Arial,sans-serif;font-size:8.5pt;color:#444}}`;
+  const old=document.title;document.title=`${(S.u0_name||"Student").split(/\s+/).pop()} - ${name} - ${which==="plan"?"Business Plan":"Loan Package"}`;
+  setTimeout(()=>{window.print();document.title=old;},50);
+}
+
+/* ---------- start ---------- */
+const m=location.hash.match(/^#u(\d+)$/);
+render(m?+m[1]:(Number.isInteger(S._unit)?S._unit:0));
+if(Object.keys(S).length>1)stamp("Your saved work is loaded");
+</script>
 </body>
 </html>

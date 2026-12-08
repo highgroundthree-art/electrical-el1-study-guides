@@ -57,7 +57,7 @@ Each module that has them keeps its student guided notes and two lecture decks (
 
 ## Business tab
 
-`business.html` is the Business page. It holds the download link and steps for the Business Plan and Loan Assembly Guide (`Business_Plan_and_Loan_Assembly_Guide.docx`), a fillable Word file students complete and save as a PDF to turn in. Its content comes from SBA.gov guidance.
+`business.html` is the Business page: **Start Your Own Business**, a self-guided class (about 20 hours, 13 units numbered 0–12) for program downtime. Students plan a business they dream of owning and fill in every blank as if opening it in Arizona: lean plan, market research, marketing, legal structure, the Arizona steps (ACC filing, trade name, EIN, ADOR TPT, city license, ROC or other trade board, employer rules), operations, startup costs, break-even, 12-month cash flow, 5-year projection, SBA funding and a loan package. Answers autosave in the student's browser (localStorage) with a JSON backup download/load. Unit 12 prints two documents: a business plan in SBA's nine-section format and a loan package (sources and uses, loan terms, practice personal financial statement, document checklist). Fees and rules were checked on 2026-12-07; recheck yearly. The older Word guide (`Business_Plan_and_Loan_Assembly_Guide.docx`) is still linked from Unit 0.
 
 ## Privacy
 
